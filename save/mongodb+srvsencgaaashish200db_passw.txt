@@ -1,0 +1,6 @@
+mongodb+srv://sencgaaashish200:<db_password>@cluster0.lfjgl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0         string
+
+
+
+
+https://delta-ppph.onrender.com    main link

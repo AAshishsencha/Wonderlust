@@ -1,0 +1,1 @@
+mongodb+srv://sencgaaashish200:Bv3FmwwY2YIT2AT0@cluster0.lfjgl.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0         string
